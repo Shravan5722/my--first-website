@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dummy Resume | Shravan Shivaji Rajapure - Frontend Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .resume-page-wrapper {
+      padding: 7rem 0 4.5rem;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top right, rgba(212, 175, 55, 0.1), transparent 45%),
+        var(--bg-deep);
+    }
+
+    .resume-sheet {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-gold);
+      border-radius: 24px;
+      padding: 3rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), var(--gold-glow);
+    }
+
+    .resume-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .resume-header {
+      padding-bottom: 1.75rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .resume-header h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 0.35rem;
+    }
+
+    .resume-contact-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .resume-contact-line span i {
+      color: var(--gold-primary);
+      margin-right: 0.4rem;
+    }
+
+    .resume-section {
+      margin-bottom: 2rem;
+    }
+
+    .resume-section-title {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--gold-primary);
+      margin-bottom: 1rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .resume-two-col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .resume-block {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 1.35rem;
+    }
+
+    .resume-block h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.4rem;
+      color: var(--text-primary);
+    }
+
+    .resume-block-meta {
+      font-size: 0.8rem;
+      color: var(--gold-primary);
+      margin-bottom: 0.6rem;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .resume-sheet {
+        padding: 1.75rem;
+      }
+
+      .resume-two-col {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+
+      .resume-page-wrapper {
+        padding: 0;
+        background: none;
+      }
+
+      .resume-top-bar {
+        display: none;
+      }
+
+      .resume-sheet {
+        border: none;
+        box-shadow: none;
+        background: #ffffff;
+        color: #111111;
+        padding: 0;
+      }
+
+      .resume-block {
+        background: #f8f8f8;
+        border-color: #dddddd;
+      }
+
+      p,
+      li,
+      .resume-contact-line {
+        color: #333333;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="resume-page-wrapper">
+    <div class="container">
+      <div class="resume-top-bar">
+        <a href="index.html" class="btn btn-secondary btn-sm">
+          <i class="fas fa-arrow-left"></i> Back to Portfolio
+        </a>
+        <span class="project-badge">Dummy Resume Template · Pure HTML &amp; CSS</span>
+      </div>
+
+      <article class="resume-sheet">
+        <header class="resume-header">
+          <span class="subtitle" style="margin-bottom: 0.4rem;">Frontend Developer Resume (Dummy)</span>
+          <h1>Shravan Shivaji <span class="gold-text">Rajapure</span></h1>
+          <p style="font-size: 1.05rem; color: var(--gold-light);">Frontend Developer · HTML5 &amp; CSS3 Specialist</p>
+          <div class="resume-contact-line">
+            <span><i class="fas fa-map-marker-alt"></i> Maharashtra, India</span>
+            <span><i class="fas fa-envelope"></i> shravan.rajapure.dev@example.com</span>
+            <span><i class="fas fa-phone-alt"></i> +91 90000 00000 (Dummy)</span>
+            <span><i class="fas fa-globe"></i> Portfolio: index.html</span>
+          </div>
+        </header>
+
+        <section class="resume-section">
+          <h2 class="resume-section-title">Career Summary</h2>
+          <p>
+            Motivated Frontend Developer with hands-on experience designing clean, responsive, and luxury-styled web
+            applications. Skilled in semantic HTML5, modern CSS3 (Grid, Flexbox, Glassmorphism, CSS Variables, and
+            Keyframe Animations), and structured multi-page project architecture.
+          </p>
+        </section>
+
+        <section class="resume-section">
+          <h2 class="resume-section-title">Technical Knowledge &amp; Languages</h2>
+          <div class="resume-two-col">
+            <div class="resume-block">
+              <h3>Frontend &amp; Programming</h3>
+              <ul class="service-features" style="border-top: none; padding-top: 0.4rem;">
+                <li>HTML5 &amp; Semantic Accessibility</li>
+                <li>CSS3 (Grid, Flexbox, Transitions, Variables)</li>
+                <li>JavaScript (ES6+ DOM Basics)</li>
+                <li>C / C++ &amp; Python (Foundations)</li>
+              </ul>
+            </div>
+
+            <div class="resume-block">
+              <h3>Tools &amp; Spoken Languages</h3>
+              <ul class="service-features" style="border-top: none; padding-top: 0.4rem;">
+                <li>Bootstrap 5 &amp; Responsive Design</li>
+                <li>Git, GitHub &amp; Firebase Hosting Basics</li>
+                <li>English (Professional Proficiency)</li>
+                <li>Marathi (Native) &amp; Hindi (Fluent)</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="resume-section">
+          <h2 class="resume-section-title">Project Name History</h2>
+          <div class="resume-two-col">
+            <div class="resume-block">
+              <h3>Creation Events Website</h3>
+              <div class="resume-block-meta">2026 · HTML5, CSS3, JS, Firebase</div>
+              <p style="font-size: 0.9rem;">Multi-page luxury event management website with Obsidian &amp; Gold styling,
+                gallery filtering, and inquiry form integration.</p>
+            </div>
+
+            <div class="resume-block">
+              <h3>MSRTC Bus Timetable Website</h3>
+              <div class="resume-block-meta">2026 · HTML5, CSS3, Bilingual UI</div>
+              <p style="font-size: 0.9rem;">Live bus schedule and station departure portal supporting Marathi and
+                English route monitoring.</p>
+            </div>
+
+            <div class="resume-block">
+              <h3>Multi-Mode Calculator App</h3>
+              <div class="resume-block-meta">2026 · HTML5, CSS3</div>
+              <p style="font-size: 0.9rem;">Glassmorphic calculator interface covering standard, scientific, and
+                conversion modes.</p>
+            </div>
+
+            <div class="resume-block">
+              <h3>Personal Portfolio Website</h3>
+              <div class="resume-block-meta">2026 · 100% Pure HTML &amp; CSS</div>
+              <p style="font-size: 0.9rem;">Zero-JavaScript developer portfolio styled in the signature Creation Events
+                design language.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="resume-section" style="margin-bottom: 0;">
+          <h2 class="resume-section-title">Education &amp; Declaration (Dummy)</h2>
+          <div class="resume-block">
+            <h3>Diploma / Degree in Information Technology (Sample Entry)</h3>
+            <div class="resume-block-meta">Maharashtra · Frontend &amp; Web Development Focus</div>
+            <p style="font-size: 0.9rem;">
+              Note: This is a dummy resume template prepared for portfolio demonstration. You can customize education
+              details, contact number, and email anytime directly inside <code>resume.html</code>.
+            </p>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+</body>
+
+</html>

@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shravan Shivaji Rajapure | Frontend Developer Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Shravan Shivaji Rajapure, Frontend Developer. Explore my frontend knowledge, languages I know, project name history, and dummy resume built with pure HTML5 and CSS3.">
+
+  <!-- CSS Stylesheet (Creation Events Luxury Obsidian & Gold Theme) -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Sticky Glass Navbar (Pure CSS Mobile Toggle) -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary Navigation">
+        <a href="#home" class="logo">
+          SHRAVAN <span class="logo-gold">RAJAPURE</span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+        <label for="nav-toggle" class="mobile-toggle" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#knowledge" class="nav-link">Knowledge</a></li>
+          <li><a href="#languages" class="nav-link">Languages</a></li>
+          <li><a href="#projects" class="nav-link">Project History</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <a href="#resume-modal" class="btn btn-secondary btn-sm">
+            <i class="fas fa-file-alt"></i> Dummy Resume
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Frontend Developer · Pure HTML &amp; CSS
+          </div>
+          <h1>
+            Shravan Shivaji <span class="gold-text">Rajapure</span>
+          </h1>
+          <p class="hero-lead">
+            Crafting luxury, responsive, and high-precision web interfaces using clean semantic HTML5 and modern CSS3.
+            Styled in the signature Obsidian &amp; Gold aesthetic inspired by my Creation Events web project.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#resume-modal" class="btn btn-primary">
+              <i class="fas fa-eye"></i> View Dummy Resume
+            </a>
+            <a href="resume.html" download="Shravan_Shivaji_Rajapure_Dummy_Resume.html" class="btn btn-secondary">
+              <i class="fas fa-download"></i> Download Resume (Dummy)
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <i class="fas fa-layer-group"></i> Project History
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span><i class="fas fa-code"></i> Role: Frontend Developer</span>
+            <span><i class="fas fa-palette"></i> Style: Creation Events Theme</span>
+            <span><i class="fas fa-check-circle"></i> Stack: 100% HTML5 &amp; CSS3</span>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Developer Summary Card">
+          <div class="profile-avatar">SR</div>
+          <div class="profile-card-header">
+            <h3>Shravan Shivaji Rajapure</h3>
+            <div class="profile-role">Frontend Developer</div>
+          </div>
+
+          <div class="profile-specs">
+            <div class="profile-spec-row">
+              <span>Core Focus</span>
+              <span>HTML5 &amp; CSS3 UI</span>
+            </div>
+            <div class="profile-spec-row">
+              <span>Design Style</span>
+              <span>Obsidian &amp; Gold Glass</span>
+            </div>
+            <div class="profile-spec-row">
+              <span>Projects Built</span>
+              <span>4+ Web Projects</span>
+            </div>
+            <div class="profile-spec-row">
+              <span>Spoken Languages</span>
+              <span>English · Marathi · Hindi</span>
+            </div>
+          </div>
+
+          <a href="resume.html" class="btn btn-primary" style="width: 100%;">
+            <i class="fas fa-file-invoice"></i> Open Full Dummy Resume
+          </a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Counter Strip (Creation Events style) -->
+  <section class="stats-section" aria-label="Portfolio Highlights">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number gold-text">100%</div>
+          <div class="stat-label">Pure HTML &amp; CSS Build</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number gold-text">4+</div>
+          <div class="stat-label">Completed Projects</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number gold-text">6+</div>
+          <div class="stat-label">Languages &amp; Tech Skills</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number gold-text">3</div>
+          <div class="stat-label">Spoken Languages</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Knowledge Bento Grid Section -->
+  <section id="knowledge" class="section-padding section-alt">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="subtitle">Core Expertise</span>
+        <h2>My Frontend <span class="gold-text">Knowledge</span></h2>
+        <p>Practical web development skills focused on clean layout architecture, visual hierarchy, responsive grids,
+          and luxury user experiences.</p>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card col-2">
+          <div class="bento-icon"><i class="fab fa-html5"></i></div>
+          <h3>Semantic HTML5 &amp; Page Structure</h3>
+          <p>
+            Strong command over accessible, well-structured HTML5 markup using semantic tags
+            (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;section&gt;</code>,
+            <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, and <code>&lt;footer&gt;</code>), clean
+            multi-page navigation, forms, and SEO-friendly document structure.
+          </p>
+          <div class="knowledge-tags">
+            <span class="tag-pill">Semantic Tags</span>
+            <span class="tag-pill">Clean Forms</span>
+            <span class="tag-pill">Accessible Landmarks</span>
+            <span class="tag-pill">Pure HTML Interactive Modals</span>
+          </div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon"><i class="fab fa-css3-alt"></i></div>
+          <h3>Modern CSS3 &amp; Styling</h3>
+          <p>
+            Designing glassmorphism navbars, CSS variables, gradient typography, card hover transitions, and luxury
+            dark-gold interfaces without heavy libraries.
+          </p>
+          <div class="knowledge-tags">
+            <span class="tag-pill">CSS Variables</span>
+            <span class="tag-pill">Glassmorphism</span>
+            <span class="tag-pill">Keyframes</span>
+          </div>
+        </article>
+
+        <article class="bento-card">
+          <div class="bento-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Responsive Layout Systems</h3>
+          <p>
+            Building adaptive websites across desktop, tablet, and mobile viewports using CSS Grid, Flexbox, clamp()
+            fluid typography, and media queries.
+          </p>
+          <div class="knowledge-tags">
+            <span class="tag-pill">CSS Grid</span>
+            <span class="tag-pill">Flexbox</span>
+            <span class="tag-pill">Media Queries</span>
+          </div>
+        </article>
+
+        <article class="bento-card col-2">
+          <div class="bento-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>UI Architecture &amp; Web Project Integration</h3>
+          <p>
+            Experience organizing real-world static &amp; interactive websites—from multi-page event showcases and
+            gallery grids to timetable portals, calculator interfaces, and Firebase Firestore form/rule integration.
+          </p>
+          <div class="knowledge-tags">
+            <span class="tag-pill">Bento Grid UI</span>
+            <span class="tag-pill">Multi-Page Architecture</span>
+            <span class="tag-pill">Firebase Hosting &amp; Rules</span>
+            <span class="tag-pill">Git Workflow</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Languages I Know Section -->
+  <section id="languages" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="subtitle">Technical &amp; Spoken Fluency</span>
+        <h2>Languages <span class="gold-text">I Know</span></h2>
+        <p>The markup, styling, programming languages, and human languages I use to build and communicate effectively.</p>
+      </div>
+
+      <div class="languages-wrapper">
+        <!-- Coding & Web Languages -->
+        <div class="lang-panel">
+          <div class="lang-panel-header">
+            <div class="lang-panel-icon"><i class="fas fa-terminal"></i></div>
+            <div>
+              <h3>Web &amp; Programming Languages</h3>
+              <p style="font-size: 0.85rem;">Core frontend languages &amp; foundational code skills</p>
+            </div>
+          </div>
+
+          <div class="skill-bar-list">
+            <div>
+              <div class="skill-item-head">
+                <span>HTML5 (Markup &amp; Semantic Structure)</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="width: 95%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="skill-item-head">
+                <span>CSS3 (Grid, Flexbox, Variables, Animations)</span>
+                <span>92%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="width: 92%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="skill-item-head">
+                <span>JavaScript (DOM &amp; UI Interactivity)</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="width: 75%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="skill-item-head">
+                <span>C / C++ &amp; Python (Programming Basics)</span>
+                <span>70%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="width: 70%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Styling Frameworks, Tools & Spoken Languages -->
+        <div class="lang-panel">
+          <div class="lang-panel-header">
+            <div class="lang-panel-icon"><i class="fas fa-globe"></i></div>
+            <div>
+              <h3>UI Tools &amp; Spoken Languages</h3>
+              <p style="font-size: 0.85rem;">Styling ecosystems and everyday communication</p>
+            </div>
+          </div>
+
+          <div class="skill-bar-list">
+            <div>
+              <div class="skill-item-head">
+                <span>Responsive Design &amp; Bootstrap</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="skill-item-head">
+                <span>Firebase / Firestore Rules Basics</span>
+                <span>68%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="width: 68%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 1.8rem;">
+            <span class="subtitle" style="margin-bottom: 0.4rem;">Languages I Speak</span>
+            <div class="spoken-grid">
+              <div class="spoken-card">
+                <h4>English</h4>
+                <span>Professional</span>
+              </div>
+              <div class="spoken-card">
+                <h4>Marathi</h4>
+                <span>Native</span>
+              </div>
+              <div class="spoken-card">
+                <h4>Hindi</h4>
+                <span>Fluent</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Name History Section -->
+  <section id="projects" class="section-padding section-alt">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="subtitle">Chronological Archive</span>
+        <h2>My Project Name <span class="gold-text">History</span></h2>
+        <p>A timeline of the web projects I have designed, structured, and built across event management, transit portals, and UI tools.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Project 1: Creation Events -->
+        <article class="project-card">
+          <div class="project-banner">
+            <div>
+              <div class="project-date">October 2026 · Featured Style Origin</div>
+              <h3>Creation Events Website</h3>
+            </div>
+            <span class="project-index">01</span>
+          </div>
+          <div class="project-info">
+            <div style="margin-bottom: 1rem;">
+              <span class="project-badge">HTML5 · CSS3 · Luxury Theme</span>
+            </div>
+            <p>
+              Premium event management website crafted for Creation Events Mumbai featuring an Obsidian &amp; Gold
+              glassmorphism design system, multi-page navigation, filterable gallery, games &amp; activities showcase,
+              and Firebase contact integration.
+            </p>
+            <ul class="service-features">
+              <li>Pages: Home, About, Services, Games, Gallery &amp; Contact</li>
+              <li>Signature gold gradients, sticky glass navbar &amp; bento grid</li>
+              <li>Firestore security rules &amp; inquiry booking flow</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 2: MSRTC Bus Management & Timetable Portal -->
+        <article class="project-card">
+          <div class="project-banner">
+            <div>
+              <div class="project-date">October 2026 · Public Utility Portal</div>
+              <h3>MSRTC Bus Timetable &amp; Schedule Website</h3>
+            </div>
+            <span class="project-index">02</span>
+          </div>
+          <div class="project-info">
+            <div style="margin-bottom: 1rem;">
+              <span class="project-badge">HTML5 · CSS3 · Bilingual UI</span>
+            </div>
+            <p>
+              Live bus timetable arrangement, monitoring, and station departure board website for MSRTC routes across
+              Maharashtra with Marathi &amp; English bilingual support, route search, and schedule management views.
+            </p>
+            <ul class="service-features">
+              <li>Digital LED-inspired departure board &amp; route filtering</li>
+              <li>Marathi &amp; English station labels with clean card layout</li>
+              <li>Structured schedule management &amp; status indicators</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 3: Multi-Mode Calculator Project -->
+        <article class="project-card">
+          <div class="project-banner">
+            <div>
+              <div class="project-date">July 2026 · Interactive Tool</div>
+              <h3>Multi-Mode Calculator Project</h3>
+            </div>
+            <span class="project-index">03</span>
+          </div>
+          <div class="project-info">
+            <div style="margin-bottom: 1rem;">
+              <span class="project-badge">HTML5 · CSS3 · Glassmorphic UI</span>
+            </div>
+            <p>
+              Modern web-based calculator application concept designed with sleek dark glassmorphism, clean button grids,
+              and multiple calculation workflows including standard, scientific, and unit conversion views.
+            </p>
+            <ul class="service-features">
+              <li>Precision grid keypad layout with visual hierarchy</li>
+              <li>Dark theme contrast with subtle accent highlights</li>
+              <li>Responsive desktop and mobile layout structure</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 4: Current Portfolio -->
+        <article class="project-card">
+          <div class="project-banner">
+            <div>
+              <div class="project-date">December 2026 · Latest Build</div>
+              <h3>Shravan Rajapure Developer Portfolio</h3>
+            </div>
+            <span class="project-index">04</span>
+          </div>
+          <div class="project-info">
+            <div style="margin-bottom: 1rem;">
+              <span class="project-badge">100% Pure HTML &amp; CSS</span>
+            </div>
+            <p>
+              Personal frontend developer portfolio built entirely with HTML5 and CSS3 (zero JavaScript), combining my
+              developer knowledge, known languages, project history, and dummy resume inside the Creation Events aesthetic.
+            </p>
+            <ul class="service-features">
+              <li>Zero-JS mobile menu toggle &amp; pure CSS resume modal</li>
+              <li>Dedicated printable &amp; downloadable dummy resume page</li>
+              <li>Consistent Creation Events typography and gold palette</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dummy Resume Section -->
+  <section id="resume" class="section-padding">
+    <div class="container">
+      <div class="resume-banner">
+        <div class="resume-banner-text">
+          <span class="subtitle">Curriculum Vitae (Sample)</span>
+          <h2>Ready to View My <span class="gold-text">Dummy Resume?</span></h2>
+          <p>
+            Click below to preview my sample Frontend Developer resume right inside this page using pure CSS, open the
+            full printable resume document, or download a copy directly.
+          </p>
+        </div>
+
+        <div class="resume-banner-actions">
+          <a href="#resume-modal" class="btn btn-primary">
+            <i class="fas fa-file-alt"></i> View Dummy Resume
+          </a>
+          <a href="resume.html" class="btn btn-secondary">
+            <i class="fas fa-external-link-alt"></i> Open Resume Page
+          </a>
+          <a href="resume.html" download="Shravan_Shivaji_Rajapure_Dummy_Resume.html" class="btn btn-secondary">
+            <i class="fas fa-download"></i> Download Dummy Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Developer Highlights (Pure CSS <details> Accordion like Creation Events FAQ) -->
+  <section class="section-padding section-alt">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="subtitle">Quick Overview</span>
+        <h2>Developer <span class="gold-text">Highlights</span></h2>
+        <p>Expand any card below to view quick details about my frontend workflow and design standards.</p>
+      </div>
+
+      <div class="faq-grid">
+        <details class="faq-item" open>
+          <summary>Why is this website built with 100% HTML &amp; CSS?</summary>
+          <p>
+            Pure HTML5 and CSS3 keep the portfolio lightweight, fast-loading, and dependency-free. Even the mobile
+            navigation drawer, accordion sections, and Dummy Resume modal work smoothly with zero JavaScript.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What design style does this portfolio follow?</summary>
+          <p>
+            It follows the signature luxury Obsidian &amp; Gold styling from my Creation Events project—using Playfair
+            Display headings, Inter body typography, frosted glass navigation, and warm gold gradients.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How does the Dummy Resume button work?</summary>
+          <p>
+            Clicking "View Dummy Resume" triggers a pure CSS <code>:target</code> modal preview on this page, while
+            "Download Dummy Resume" and "Open Resume Page" link to a dedicated printable HTML resume template.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Which frontend areas am I continuing to grow in?</summary>
+          <p>
+            Alongside mastering responsive CSS Grid/Flexbox and semantic HTML5, I continue building practical projects
+            with JavaScript interactivity, component-driven UI design, and modern web hosting workflows.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="subtitle">Get In Touch</span>
+        <h2>Connect With <span class="gold-text">Shravan</span></h2>
+        <p>Open to frontend developer opportunities, portfolio collaborations, and creative web design projects.</p>
+      </div>
+
+      <div class="contact-cards-grid">
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fas fa-user-tie"></i></div>
+          <h3>Developer Name</h3>
+          <p>Shravan Shivaji Rajapure<br>Frontend Developer</p>
+          <a href="#home" class="btn btn-secondary btn-sm">Back to Top</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+          <h3>Email (Dummy Contact)</h3>
+          <p>shravan.rajapure.dev@example.com<br>Available for Frontend Roles</p>
+          <a href="mailto:shravan.rajapure.dev@example.com" class="btn btn-primary btn-sm">Send Email</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fas fa-file-download"></i></div>
+          <h3>Resume Access</h3>
+          <p>Preview or download the formatted dummy resume anytime.</p>
+          <a href="#resume-modal" class="btn btn-secondary btn-sm">Open Dummy Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pure CSS :target Modal for Dummy Resume -->
+  <div id="resume-modal" class="modal-overlay" role="dialog" aria-labelledby="modal-resume-title">
+    <div class="modal-card">
+      <a href="#resume" class="modal-close" aria-label="Close dummy resume modal">&times;</a>
+
+      <div class="modal-resume-head">
+        <span class="subtitle" style="margin-bottom: 0.35rem;">Dummy Resume Preview</span>
+        <h2 id="modal-resume-title">Shravan Shivaji <span class="gold-text">Rajapure</span></h2>
+        <p style="margin-top: 0.35rem;">Frontend Developer · Mumbai, Maharashtra, India · shravan.rajapure.dev@example.com</p>
+      </div>
+
+      <div class="modal-resume-grid">
+        <div class="modal-box">
+          <h4>Frontend Knowledge</h4>
+          <ul>
+            <li>Semantic HTML5 &amp; Accessible Layouts</li>
+            <li>Modern CSS3 (Grid, Flexbox, Glassmorphism)</li>
+            <li>Responsive Mobile-First Web Design</li>
+            <li>UI Architecture &amp; Component Styling</li>
+          </ul>
+        </div>
+
+        <div class="modal-box">
+          <h4>Languages Known</h4>
+          <ul>
+            <li><strong>Technical:</strong> HTML5, CSS3, JavaScript, C/C++, Python</li>
+            <li><strong>Frameworks/Tools:</strong> Bootstrap, Git, Firebase Basics</li>
+            <li><strong>Spoken:</strong> English, Marathi, Hindi</li>
+          </ul>
+        </div>
+
+        <div class="modal-box">
+          <h4>Project History</h4>
+          <ul>
+            <li><strong>Creation Events</strong> — Luxury Event Website</li>
+            <li><strong>MSRTC Portal</strong> — Bus Timetable Website</li>
+            <li><strong>Calculator App</strong> — Multi-Mode Web UI</li>
+            <li><strong>Portfolio Website</strong> — Pure HTML &amp; CSS</li>
+          </ul>
+        </div>
+
+        <div class="modal-box">
+          <h4>Profile Summary (Dummy)</h4>
+          <p>
+            Detail-oriented Frontend Developer passionate about crafting clean, responsive, and visually refined web
+            experiences with strong command over HTML5, CSS3, and modern layout systems.
+          </p>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#resume" class="btn btn-secondary btn-sm">Close Preview</a>
+        <a href="resume.html" class="btn btn-secondary btn-sm">
+          <i class="fas fa-external-link-alt"></i> Open Full Page
+        </a>
+        <a href="resume.html" download="Shravan_Shivaji_Rajapure_Dummy_Resume.html" class="btn btn-primary btn-sm">
+          <i class="fas fa-download"></i> Download Dummy Resume
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer (Creation Events 4-column style) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#home" class="logo footer-logo">
+            SHRAVAN <span class="logo-gold">RAJAPURE</span>
+          </a>
+          <p class="footer-desc">
+            Frontend Developer crafting clean HTML5 &amp; CSS3 web experiences inspired by the Creation Events Obsidian
+            &amp; Gold luxury aesthetic.
+          </p>
+          <div class="footer-socials">
+            <a href="#projects" class="social-icon" aria-label="Projects"><i class="fas fa-code"></i></a>
+            <a href="#knowledge" class="social-icon" aria-label="Knowledge"><i class="fas fa-laptop-code"></i></a>
+            <a href="#resume-modal" class="social-icon" aria-label="Dummy Resume"><i class="fas fa-file-alt"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#knowledge">My Knowledge</a></li>
+            <li><a href="#languages">Languages I Know</a></li>
+            <li><a href="#projects">Project History</a></li>
+            <li><a href="#resume-modal">Dummy Resume</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Project History</h3>
+          <ul class="footer-links">
+            <li><a href="#projects">Creation Events Website</a></li>
+            <li><a href="#projects">MSRTC Bus Timetable</a></li>
+            <li><a href="#projects">Multi-Mode Calculator</a></li>
+            <li><a href="#projects">Developer Portfolio</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Developer Info</h3>
+          <ul class="footer-contact-info">
+            <li>
+              <span><i class="fas fa-user"></i></span>
+              Shravan Shivaji Rajapure
+            </li>
+            <li>
+              <span><i class="fas fa-briefcase"></i></span>
+              Frontend Developer (HTML5 &amp; CSS3)
+            </li>
+            <li>
+              <span><i class="fas fa-map-marker-alt"></i></span>
+              Maharashtra, India
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Shravan Shivaji Rajapure. Built with 100% Pure HTML &amp; CSS.</p>
+        <div class="footer-bottom-links">
+          <a href="#resume-modal">View Dummy Resume</a>
+          <a href="resume.html">Printable Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
